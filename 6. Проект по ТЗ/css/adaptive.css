@@ -1,0 +1,2294 @@
+@media screen and (max-width: 2560px) {
+    .item__information {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 1625px) {
+    #menu {
+        width: 412px;
+    }
+
+    .menu__close {
+        left: 205px;
+    }
+
+    .menu__main {
+        left: 205px;
+    }
+
+    .nav a {
+        left: 205px;
+    }
+
+    .item__information {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    #menu {
+        width: 312px;
+    }
+
+    .menu__close {
+        left: 125px;
+    }
+
+    .menu__main {
+        left: 125px;
+    }
+
+    .nav a {
+        left: 125px;
+    }
+
+    .icon {
+        top: 100%;
+    }
+
+    .guarantee__payment {
+        height: 330px;
+    }
+
+    .item__information {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 1229px) {
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+        width: 100%;
+    }
+
+    #menu {
+        width: 312px;
+    }
+
+    .menu__close {
+        left: 125px;
+    }
+
+    .menu__main {
+        left: 125px;
+    }
+
+    .nav a {
+        left: 125px;
+    }
+
+    .project__information h3 {
+        font-size: 20px;
+    }
+
+    .project__information p {
+        font-size: 14px;
+        width: 300px;
+    }
+
+    .information__ellipse {
+        width: 83px;
+        height: 83px;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .ellipse-one {
+        margin-left: 12px;
+    }
+
+    .technology__item {
+        width: 200px;
+    }
+
+    .tech-item h3 {
+        font-size: 16px;
+    }
+
+    .tech-item p {
+        font-size: 12px;
+    }
+
+    .line-one path {
+        display: none;
+    }
+
+    .line-two path {
+        display: none;
+    }
+
+    .line-three path {
+        display: none;
+    }
+
+    .line-four path {
+        display: none;
+    }
+
+    .line-five path {
+        display: none;
+    }
+
+    .line-one {
+        top: 126px;
+        left: 269px;
+    }
+
+    .line-two {
+        top: 298px;
+        left: 305px;
+    }
+
+    .line-three {
+        top: 364px;
+        left: 528px;
+    }
+
+    .line-four {
+        top: 169px;
+        right: 380px;
+    }
+
+    .line-five {
+        top: 216px;
+        right: 341px;
+    }
+
+    .guarantee__payment {
+        height: 330px;
+    }
+
+    .guarantee__term {
+        width: 490px;
+    }
+
+    .project__description {
+        gap: 20px;
+    }
+
+    .technology__content img {
+        width: 100%;
+    }
+
+    .main__form img {
+        width: 150%;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .item__information {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .container {
+        padding-left: 30px;
+        padding-right: 30px;
+        width: 100%;
+    }
+
+    .image-main {
+        width: 100%;
+    }
+
+    .slider__text {
+        width: 500px;
+    }
+
+    .bid {
+        font-size: 14px;
+    }
+
+    .phone-two {
+        font-size: 14px;
+    }
+
+    .main__input {
+        width: 100%;
+    }
+
+    .input-one input {
+        width: 100%;
+    }
+
+    .btn__two {
+        width: 100%;
+    }
+
+    .new__home {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .technology__image img {
+        width: 100%;
+    }
+
+    .project__information {
+        width: 100%;
+    }
+
+    .project {
+        margin: 0 auto;
+    }
+
+    .project h2 {
+        text-align: center;
+        padding-top: 102px;
+        padding-bottom: 70px;
+        font-size: 40px;
+    }
+
+    .project__description {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .image-gap {
+        display: flex;
+    }
+
+    .image-gap img {
+        max-width: 100%;
+    }
+
+    .image {
+        padding-left: 0;
+        padding-top: 0;
+    }
+
+    .line-one {
+        top: 115px;
+        left: 182px;
+    }
+
+    .line-two {
+        top: 260px;
+        left: 220px;
+    }
+
+    .line-three {
+        top: 350px;
+        left: 420px;
+    }
+
+    .line-four {
+        top: 150px;
+        right: 300px;
+    }
+
+    .line-five {
+        top: 190px;
+        right: 240px;
+    }
+
+    .slider__text {
+        width: 578px;
+    }
+
+    .slider img {
+        height: 380px;
+    }
+
+    .main__map {
+        justify-content: center;
+    }
+
+    .project__information h3 {
+        font-size: 30px;
+        font-family: var(--museo500);
+        color: var(--text);
+    }
+
+    .project__information p {
+        font-size: 18px;
+        font-family: var(--museo300);
+        color: var(--text);
+        padding-top: 40px;
+        width: 455px;
+    }
+
+    .information__ellipse {
+        border-radius: 50%;
+        background-color: transparent;
+        border: 1px solid var(--gold);
+        width: 108px;
+        height: 108px;
+        text-align: center;
+        transition: .5s;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .project__information span {
+        font-size: 20px;
+        font-family: var(--museo500);
+        color: var(--gold);
+        display: block;
+        margin: auto;
+        padding-top: 40px;
+        transition: .5s;
+    }
+
+    .information__ellipse:hover {
+        background-color: var(--gold);
+    }
+
+    .project__information span:hover {
+        color: var(--bg);
+    }
+
+    .ellipse-one {
+        margin-left: 30px;
+    }
+
+    .button-project {
+        width: 365px;
+        height: 60px;
+        font-size: 18px;
+        font-family: var(--museobold);
+        color: rgb(37, 37, 45);
+    }
+
+    .button__second {
+        border-color: var(--text);
+        border-style: solid;
+        background: transparent;
+        width: 363px;
+        height: 58px;
+        font-size: 18px;
+        font-family: var(--museobold);
+        color: var(--text);
+        margin-top: 20px;
+    }
+
+    .description-one {
+        padding-top: 113px;
+    }
+
+    .description-none {
+        display: none;
+        padding-top: 113px;
+    }
+
+    .description-none.active {
+        display: flex;
+    }
+
+    .other__text img {
+        transition: transform 0.3s;
+    }
+
+    .other.active img {
+        transform: rotate(180deg);
+    }
+
+    .image__none {
+        width: 588px;
+        height: 370px;
+    }
+
+    .other {
+        display: flex;
+        justify-content: center;
+        padding-top: 63px;
+    }
+
+    .other__text {
+        font-size: 18px;
+        font-family: var(--museo500);
+        color: rgb(137, 137, 138);
+        cursor: pointer;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__term {
+        width: 410px;
+    }
+
+    .guarantee__payment {
+        height: 330px;
+    }
+
+    .guarantee__payment p {
+        width: 200px;
+    }
+
+    .guarantee__text p {
+        width: 270px;
+    }
+
+    .main__form img {
+        width: 100%;
+    }
+
+    .order-form {
+        width: 370px;
+    }
+
+    .order__form h1 {
+        font-size: 30px;
+    }
+
+    .map__image-one {
+        display: none;
+    }
+
+    .map__image-two {
+        display: none;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 20px;
+    }
+
+    .item__information {
+        visibility: hidden;
+    }
+
+}
+
+@media screen and (max-width: 880px) {
+    .guarantee__main {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .button-second {
+        width: 363px;
+    }
+
+    .guarantee__text p {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .guarantee__term {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .term-one {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .guarantee__text {
+        padding-left: 20px;
+    }
+
+    .guarantee__text h3 {
+        font-size: 16px;
+        padding-top: 20px;
+        width: 140px;
+    }
+
+    .guarantee__main img {
+        width: 30px;
+    }
+
+    .guarantee__payment h3 {
+        font-size: 16;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 20px;
+    }
+
+    .line-one {
+        top: 114px;
+        left: 108px;
+    }
+
+    .line-two {
+        top: 220px;
+        left: 159px;
+    }
+
+    .line-three {
+        top: 286px;
+        left: 354px;
+    }
+
+    .line-four {
+        top: 140px;
+        right: 236px;
+    }
+
+    .line-five {
+        top: 162px;
+        right: 178px;
+    }
+
+    .tech-item p {
+        width: 215px;
+    }
+
+    .item__information {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .logo {
+        margin-left: 0;
+    }
+
+    .main__phone {
+        display: none;
+    }
+
+    .main__text h1 {
+        font-size: 30px;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .scroll {
+        display: none;
+    }
+
+    .project h2 {
+        font-size: 30px;
+        padding-bottom: 90px;
+    }
+
+    .project__information h3 {
+        font-size: 18px;
+    }
+
+    .project__description {
+        flex-wrap: wrap;
+    }
+
+    .project__description a {
+        width: 100%;
+    }
+
+    .project__information p {
+        width: 385px;
+        padding: 0;
+    }
+
+    .ellipse-one {
+        margin-left: 30px;
+    }
+
+    .button-project {
+        width: 75%;
+    }
+
+    .button__second {
+        width: 75%;
+    }
+
+    .technology__content {
+        grid-template-columns: 1fr;
+    }
+
+    .technology__item {
+        order: 2;
+        background-color: rgb(49, 49, 57);
+        width: 290px;
+        height: 50px;
+        padding-bottom: 80px;
+        justify-self: center;
+    }
+
+    .tech-item {
+        background-color: rgb(49, 49, 57);
+    }
+
+    .tech-item p {
+        width: 254px;
+        background-color: rgb(49, 49, 57);
+        padding-left: 16px;
+        padding-bottom: 19px;
+    }
+
+    .technology__item h3 {
+        padding: 21px 0 15px 16px;
+    }
+
+    .technology__image img {
+        width: 100%;
+    }
+
+    .line-one {
+        top: 180px;
+        left: -25px;
+    }
+
+    .line-two {
+        top: 480px;
+        left: -25px;
+    }
+
+    .line-three {
+        top: 585px;
+        left: 255px;
+    }
+
+    .line-four {
+        top: 250px;
+        right: 60px;
+    }
+
+    .line-five {
+        top: 365px;
+        right: 55px;
+    }
+
+    .technology__image {
+        justify-self: center;
+    }
+
+    .project__information {
+        width: 80%;
+    }
+
+    .technology__content {
+        grid-template-columns: 1fr;
+    }
+
+    .technology__item {
+        display: none;
+    }
+
+    .tech-item {
+        display: none;
+    }
+
+    .tech-item.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .tech-item p {
+        max-width: 254px;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        padding-left: 16px;
+        padding-bottom: 19px;
+    }
+
+    .item__information {
+        display: none;
+        order: 2;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        justify-self: center;
+        font-size: 14px;
+        padding-left: 10px;
+        visibility: inherit;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .tech-item__line {
+        cursor: pointer;
+    }
+
+    .new__home {
+        grid-template-columns: 1fr;
+        justify-self: center;
+    }
+
+    .swiper-button-next {
+        display: none;
+    }
+
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .products-slider {
+        padding-top: 40px;
+        height: 355px;
+    }
+
+    .slider img {
+        width: 100%;
+        height: 225px;
+    }
+
+    .slider__text-main {
+        font-size: 14px;
+        left: 12px;
+        align-self: center;
+    }
+
+    .slider__text-dimensions span {
+        display: none;
+    }
+
+    .slider__text-dimensions {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-address {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-square span {
+        display: none;
+    }
+
+    .slider__text-square {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .guarantee__main {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .button-second {
+        width: 363px;
+    }
+
+    .guarantee__text p {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .guarantee__term {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .term-one {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .guarantee__text {
+        padding-left: 20px;
+    }
+
+    .guarantee__text h3 {
+        font-size: 16px;
+        padding-top: 20px;
+        width: 140px;
+    }
+
+    .guarantee__main img {
+        width: 30px;
+    }
+
+    .guarantee__payment h3 {
+        font-size: 16;
+    }
+
+    .oval {
+        width: 98px;
+        height: 98px;
+    }
+
+    .guarantee__payment {
+        height: 260px;
+        padding-top: 40px;
+    }
+
+    .guarantee__payment img{
+        width: 50px;
+        padding-top: 22px;
+    }
+
+    .guarantee__payment p {
+        font-size: 16px;
+    }
+
+    .guarantee__main img {
+        width: 50px;
+    }
+
+    .guarantee__text p {
+        width: 285px;
+    }
+
+    .guarantee__image {
+        padding-top: 25px;
+    }
+
+    .main__form img {
+        width: 100%;
+    }
+
+    .order__form {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .slider img {
+        height: 100%;
+    }
+
+    .products-slider {
+        height: 100%;
+    }
+
+    .slider__text {
+        width: 100%;
+    }
+
+    .main__map {
+        justify-content: center;
+    }
+
+    .map__image-one {
+        display: none;
+    }
+
+    .map__image-two {
+        display: none;
+    }
+
+    .map__text h2 {
+        font-size: 30px;
+    }
+
+    .map__text p {
+        font-size: 16px;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 20px;
+    }
+
+    .main__form img {
+        display: none;
+    }
+
+    .order__form {
+        justify-items: center;
+    }
+
+    .main__footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-two {
+        order: 1;
+    }
+
+    .social-two {
+        order: 2;
+        padding-top: 47px;
+    }
+
+    .address {
+        order: 3;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .time {
+        order: 4;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .phone-two {
+        order: 5;
+        padding-top: 50px;
+        justify-self: center;
+    }
+
+    .input-click {
+        order: 6;
+        padding-top: 13px;
+        justify-self: center;
+    }
+
+    .information__ellipse {
+        width: 83px;
+        height: 83px;
+    }
+
+    
+}
+
+
+@media screen and (max-width: 599px) {
+    .new__home {
+        grid-template-columns: 1fr;
+        justify-self: center;
+    }
+
+    .home__text {
+        width: 300px;
+    }
+
+    .products-slider {
+        height: 450px;
+    }
+
+    .project__information {
+        width: 100%;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .project__information p {
+        width: 305px;
+    }
+
+    .main__footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-two {
+        order: 1;
+    }
+
+    .social-two {
+        order: 2;
+        padding-top: 47px;
+    }
+
+    .address {
+        order: 3;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .time {
+        order: 4;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .phone-two {
+        order: 5;
+        padding-top: 50px;
+        justify-self: center;
+    }
+
+    .input-click {
+        order: 6;
+        padding-top: 13px;
+        justify-self: center;
+    }
+
+    .information__ellipse {
+        width: 83px;
+        height: 83px;
+    }
+
+    .line-one {
+        top: 184px;
+        left: -118px;
+    }
+
+    .line-two {
+        top: 383px;
+        left: -58px;
+    }
+
+    .line-three {
+        top: 456px;
+        left: 201px;
+    }
+
+    .line-four {
+        top: 207px;
+        right: 18px;
+    }
+
+    .line-five {
+        top: 275px;
+        right: -2px;
+    }
+
+    .project__image {
+        width: 100%;
+    }
+
+    .project__image img {
+        width: 100%;
+    }
+
+    .image__none {
+        height: 300px;
+    }
+}
+
+
+@media screen and (max-width: 425px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .main__phone {
+        display: none;
+    }
+
+    .logo {
+        margin: 0 auto;
+    }
+
+    #menu {
+        width: 320px;
+        height: 100%;
+    }
+
+    .menu__close {
+        left: 20px;
+    }
+
+    .menu__main {
+        left: 20px;
+    }
+
+    .nav a {
+        left: 20px;
+    }
+
+    .scroll {
+        display: none;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .main__text h1 {
+        font-size: 26px;
+    }
+
+    .main__text p {
+        font-size: 14px;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .button-main {
+        font-size: 16px;
+        width: 228px;
+    }
+
+    .project h2 {
+        font-size: 30px;
+        padding-bottom: 90px;
+    }
+
+    .project__information h3 {
+        font-size: 18px;
+    }
+
+    .project__description {
+        flex-wrap: wrap;
+    }
+
+    .project__description a {
+        width: 100%;
+    }
+
+    .project__information p {
+        width: 305px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .text {
+        position: relative;
+        top: -340px;
+    }
+
+    .image {
+        padding-left: 4px;
+        padding-top: 0;
+    }
+
+
+    .technology__content {
+        grid-template-columns: 1fr;
+    }
+
+    .technology__item {
+        display: none;
+    }
+
+    .tech-item {
+        display: none;
+    }
+
+    .tech-item.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .tech-item p {
+        max-width: 254px;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        padding-left: 16px;
+        padding-bottom: 19px;
+    }
+
+    .item__information {
+        display: none;
+        order: 2;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        justify-self: center;
+        font-size: 14px;
+        padding-left: 10px;
+        visibility: inherit;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .tech-item__line {
+        cursor: pointer;
+    }
+
+    .technology__item h3 {
+        padding: 21px 0 15px 16px;
+    }
+
+    .technology__image img {
+        width: 100%;
+    }
+
+    .new__home {
+        grid-template-columns: 1fr;
+        justify-self: center;
+    }
+
+    .home__text {
+        font-size: 16px;
+        width: 200px;
+    }
+
+    .ellipse-one {
+        margin-left: 60px;
+    }
+
+    .house h2 {
+        font-size: 30px;
+    }
+
+    
+    
+    
+    .achievements h2 {
+        font-size: 30px;
+    }
+
+    .swiper-button-next {
+        display: none;
+    }
+
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .products-slider {
+        padding-top: 40px;
+        height: 355px;
+    }
+
+    .slider img {
+        width: 100%;
+        height: 225px;
+        object-fit: contain;
+    }
+
+    .slider__text-main {
+        font-size: 14px;
+        left: 12px;
+        align-self: center;
+    }
+
+    .slider__text-dimensions span {
+        display: none;
+    }
+
+    .slider__text-dimensions {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-address {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-square span {
+        display: none;
+    }
+
+    .slider__text-square {
+        font-size: 14px;
+        left: 12px;
+    }
+
+
+
+
+
+
+    .guarantee h2 {
+        font-size: 30px;
+    }
+
+    .guarantee__main {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .button-second {
+        width: 100%;
+    }
+
+    .guarantee__text p {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .guarantee__term {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .term-one {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .guarantee__text {
+        padding-left: 20px;
+    }
+
+    .guarantee__text h3 {
+        font-size: 16px;
+        padding-top: 20px;
+        width: 140px;
+    }
+
+    .guarantee__main img {
+        width: 30px;
+    }
+
+    .guarantee__payment h3 {
+        font-size: 16;
+    }
+
+    .oval {
+        width: 98px;
+        height: 98px;
+    }
+
+    .guarantee__payment {
+        height: 260px;
+        padding-top: 40px;
+    }
+
+    .guarantee__payment img{
+        width: 50px;
+        padding-top: 22px;
+    }
+
+    .guarantee__payment p {
+        font-size: 16px;
+    }
+
+
+
+
+
+
+    .form__image img {
+        display: none;
+    }
+
+    .order__form {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .order-form {
+        width: 100%;
+    }
+
+    .map__image-one {
+        display: none;
+    }
+
+    .map__image-two {
+        display: none;
+    }
+
+    .map__text h2 {
+        font-size: 30px;
+    }
+
+    .map__text p {
+        font-size: 16px;
+    }
+
+    .main__footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-two {
+        order: 1;
+    }
+
+    .social-two {
+        order: 2;
+        padding-top: 47px;
+    }
+
+    .address {
+        order: 3;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .time {
+        order: 4;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .phone-two {
+        order: 5;
+        padding-top: 50px;
+        justify-self: center;
+    }
+
+    .input-click {
+        order: 6;
+        padding-top: 13px;
+        justify-self: center;
+    }
+
+    .project__information {
+        width: 100%;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .line-one {
+        top: 145px;
+        left: -150px;
+    }
+
+    .line-two {
+        top: 305px;
+        left: -87px;
+    }
+
+    .line-three {
+        top: 394px;
+        left: 142px;
+    }
+
+    .line-four {
+        top: 170px;
+        right: 5px;
+    }
+
+    .line-four svg {
+        width: 88px;
+    }
+
+    .line-five {
+        top: 213px;
+        right: 8px;
+    }
+
+    .line-five svg {
+        width: 130px;
+    }
+
+    .project__image {
+        width: 100%;
+    }
+
+    .project__image img {
+        width: 100%;
+    }
+
+    .image__none {
+        height: 250px;
+    }
+}
+
+
+
+@media screen and (max-width: 375px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .main__phone {
+        display: none;
+    }
+
+    .logo {
+        margin: 0 auto;
+    }
+
+    #menu {
+        width: 320px;
+        height: 100%;
+    }
+
+    .menu__close {
+        left: 20px;
+    }
+
+    .menu__main {
+        left: 20px;
+    }
+
+    .nav a {
+        left: 20px;
+    }
+
+    .scroll {
+        display: none;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .main__text h1 {
+        font-size: 26px;
+    }
+
+    .main__text p {
+        font-size: 14px;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .button-main {
+        font-size: 16px;
+        width: 228px;
+    }
+
+    .project h2 {
+        text-align: left;
+        font-size: 30px;
+        padding-bottom: 90px;
+    }
+
+    .project__information h3 {
+        font-size: 18px;
+    }
+
+    .project__description {
+        flex-wrap: wrap;
+    }
+
+    .project__description a {
+        width: 100%;
+    }
+
+    .project__information p {
+        width: 271px;
+        padding: 0;
+    }
+
+    .text {
+        position: relative;
+        top: -340px;
+    }
+
+    .image {
+        padding-left: 4px;
+        padding-top: 0;
+    }
+
+
+
+    .technology__content {
+        grid-template-columns: 1fr;
+    }
+
+    .technology__item {
+        display: none;
+    }
+
+    .tech-item {
+        display: none;
+    }
+
+    .tech-item.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .tech-item p {
+        max-width: 254px;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        padding-left: 16px;
+        padding-bottom: 19px;
+    }
+
+    .item__information {
+        display: none;
+        order: 2;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        justify-self: center;
+        font-size: 14px;
+        padding-left: 10px;
+        visibility: inherit;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .tech-item__line {
+        cursor: pointer;
+    }
+
+    .technology__item h3 {
+        padding: 21px 0 15px 16px;
+    }
+
+    .technology__image img {
+        width: 100%;
+    }
+
+    .new__home {
+        grid-template-columns: 1fr;
+        justify-self: center;
+    }
+
+    .home__text {
+        font-size: 16px;
+        width: 200px;
+    }
+
+    .ellipse-one {
+        margin-left: 7px;
+    }
+
+    .house h2 {
+        font-size: 30px;
+    }
+
+    .achievements h2 {
+        font-size: 30px;
+        width: 291px;
+    }
+
+    .swiper-button-next {
+        display: none;
+    }
+
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .products-slider {
+        padding-top: 40px;
+        height: 400px;
+    }
+
+    .slider img {
+        width: 100%;
+        height: 225px;
+        object-fit: contain;
+    }
+
+    .slider__text-main {
+        font-size: 14px;
+        left: 12px;
+        align-self: center;
+    }
+
+    .slider__text-dimensions span {
+        display: none;
+    }
+
+    .slider__text-dimensions {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-address {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-square span {
+        display: none;
+    }
+
+    .slider__text-square {
+        font-size: 14px;
+        left: 12px;
+    }
+
+
+    .guarantee h2 {
+        font-size: 30px;
+        width: 285px;
+    }
+
+    .guarantee__main {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .button-second {
+        width: 100%;
+    }
+
+    .guarantee__text p {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .guarantee__term {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .term-one {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .guarantee__text {
+        padding-left: 20px;
+    }
+
+    .guarantee__text h3 {
+        font-size: 16px;
+        padding-top: 20px;
+        width: 140px;
+    }
+
+    .guarantee__main img {
+        width: 30px;
+    }
+
+    .guarantee__payment h3 {
+        font-size: 16;
+    }
+
+    .oval {
+        width: 98px;
+        height: 98px;
+    }
+
+    .guarantee__payment {
+        height: 260px;
+        padding-top: 40px;
+        width: 100%;
+    }
+
+    .guarantee__payment img{
+        width: 50px;
+        padding-top: 22px;
+    }
+
+    .guarantee__payment p {
+        font-size: 16px;
+    }
+
+    .form__image img {
+        display: none;
+    }
+
+    .order__form {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .map__image-one {
+        display: none;
+    }
+
+    .map__image-two {
+        display: none;
+    }
+
+    .map__text h2 {
+        font-size: 30px;
+    }
+
+    .map__text p {
+        font-size: 16px;
+    }
+
+    .main__footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-two {
+        order: 1;
+    }
+
+    .social-two {
+        order: 2;
+        padding-top: 47px;
+    }
+
+    .address {
+        order: 3;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .time {
+        order: 4;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .phone-two {
+        order: 5;
+        padding-top: 50px;
+        justify-self: center;
+    }
+
+    .input-click {
+        order: 6;
+        padding-top: 13px;
+        justify-self: center;
+    }
+
+    .project__information {
+        width: 100%;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .order__form h2 {
+        font-size: 30px;
+    }
+
+    .technology h2 {
+        font-size: 30px;
+    }
+
+    .order-form {
+        width: 100%;
+    }
+
+    .line-one {
+        top: 135px;
+        left: -150px;
+    }
+
+    .line-two {
+        top: 270px;
+        left: -100px;
+    }
+
+    .line-three {
+        top: 365px;
+        left: 116px;
+    }
+
+    .line-four {
+        top: 160px;
+        right: 2px;
+    }
+
+    .line-five {
+        top: 179px;
+        right: 0px;
+    }
+
+    .achievements h2 {
+        font-size: 30px;
+        width: 271px;
+    }
+
+    .project__image {
+        width: 100%;
+    }
+
+    .project__image img {
+        width: 100%;
+    }
+
+    .image__none {
+        height: 200px;
+    }
+}
+
+
+
+@media screen and (max-width: 320px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .main__phone {
+        display: none;
+    }
+
+    .logo {
+        margin: 0 auto;
+    }
+
+    #menu {
+        width: 320px;
+        height: 100%;
+    }
+
+    .menu__close {
+        left: 20px;
+    }
+
+    .menu__main {
+        left: 20px;
+    }
+
+    .nav a {
+        left: 20px;
+    }
+
+    .scroll {
+        display: none;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .main__text h1 {
+        font-size: 26px;
+    }
+
+    .main__text p {
+        font-size: 14px;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .button-main {
+        font-size: 16px;
+        width: 228px;
+    }
+
+    .project h2 {
+        text-align: left;
+        font-size: 30px;
+        padding-bottom: 90px;
+    }
+
+    .project__information {
+        width: 100%;
+    }
+
+    .project__information h3 {
+        font-size: 18px;
+    }
+
+    .project__description {
+        flex-wrap: wrap;
+    }
+
+    .project__description a {
+        width: 100%;
+    }
+
+    .project__information p {
+        width: 271px;
+        padding: 0;
+    }
+
+    .project__information span {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .text {
+        position: relative;
+        top: -340px;
+    }
+
+    .image {
+        padding-left: 4px;
+        padding-top: 0;
+    }
+
+
+
+    
+    .technology__content {
+        grid-template-columns: 1fr;
+    }
+
+    .technology__item {
+        display: none;
+    }
+
+    .tech-item {
+        display: none;
+    }
+
+    .tech-item.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .tech-item p {
+        max-width: 254px;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        padding-left: 16px;
+        padding-bottom: 19px;
+    }
+
+    .item__information {
+        display: none;
+        order: 2;
+        width: 100%;
+        background-color: rgb(49, 49, 57);
+        justify-self: center;
+        font-size: 14px;
+        padding-left: 10px;
+        visibility: inherit;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .tech-item__line {
+        cursor: pointer;
+    }
+
+    .technology__item h3 {
+        padding: 21px 0 15px 16px;
+    }
+
+    .technology__image img {
+        width: 100%;
+    }
+
+    .new__home {
+        grid-template-columns: 1fr;
+        justify-self: center;
+    }
+
+    .home__text {
+        font-size: 16px;
+        width: 200px;
+    }
+
+    .ellipse-one {
+        margin-left: 7px;
+    }
+
+    .house h2 {
+        font-size: 30px;
+    }
+
+    .achievements h2 {
+        font-size: 30px;
+        width: 271px;
+    }
+
+    .swiper-button-next {
+        display: none;
+    }
+
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .products-slider {
+        padding-top: 40px;
+        height: 400px;
+    }
+
+    .slider img {
+        width: 100%;
+        height: 225px; 
+        object-fit: contain;
+    }
+
+    .slider__text-main {
+        font-size: 14px;
+        left: 12px;
+        align-self: center;
+    }
+
+    .slider__text-dimensions span {
+        display: none;
+    }
+
+    .slider__text-dimensions {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-address {
+        font-size: 14px;
+        left: 12px;
+    }
+
+    .slider__text-square span {
+        display: none;
+    }
+
+    .slider__text-square {
+        font-size: 14px;
+        left: 12px;
+    }
+
+
+    .guarantee h2 {
+        font-size: 30px;
+        width: 285px;
+    }
+
+    .guarantee__main {
+        flex-wrap: wrap;
+    }
+
+    .guarantee__estimate {
+        flex-wrap: wrap;
+    }
+
+    .button-second {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .button__second {
+        font-size: 14px;
+    }
+
+    .guarantee__text p {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .guarantee__term {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .term-one {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .guarantee__text {
+        padding-left: 20px;
+    }
+
+    .guarantee__text h3 {
+        font-size: 16px;
+        padding-top: 20px;
+        width: 140px;
+    }
+
+    .guarantee__main img {
+        width: 30px;
+    }
+
+    .guarantee__payment h3 {
+        font-size: 16;
+    }
+
+    .oval {
+        width: 98px;
+        height: 98px;
+    }
+
+    .guarantee__payment {
+        height: 260px;
+        padding-top: 40px;
+        width: 100%;
+    }
+
+    .guarantee__payment img{
+        width: 50px;
+        padding-top: 22px;
+    }
+
+    .guarantee__payment p {
+        font-size: 16px;
+    }
+
+    .form__image img {
+        display: none;
+    }
+
+    .order__form h2 {
+        font-size: 30px;
+    }
+
+    .technology h2 {
+        font-size: 30px;
+    }
+
+    .order-form {
+        width: 100%;
+    }
+
+    .order__form {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .map__image-one {
+        display: none;
+    }
+
+    .map__image-two {
+        display: none;
+    }
+
+    .map__text h2 {
+        font-size: 30px;
+    }
+
+    .map__text p {
+        font-size: 16px;
+    }
+
+    .main__footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-two {
+        order: 1;
+    }
+
+    .social-two {
+        order: 2;
+        padding-top: 47px;
+    }
+
+    .address {
+        order: 3;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .time {
+        order: 4;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .phone-two {
+        order: 5;
+        padding-top: 50px;
+        justify-self: center;
+    }
+
+    .input-click {
+        order: 6;
+        padding-top: 13px;
+        justify-self: center;
+    }
+
+    .information__ellipse {
+        width: 83px;
+        height: 83px;
+    }
+
+    .line-one {
+        top: 115px;
+        left: -150px;
+    }
+
+    .line-two {
+        top: 236px;
+        left: -100px;
+    }
+
+    .line-three {
+        top: 312px;
+        left: 96px;
+    }
+
+    .line-four {
+        top: 150px;
+        right: 0px;
+    }
+
+    .line-five svg {
+        width: 60px;
+    }
+
+    .line-five {
+        top: 155px;
+        right: 0px;
+    }
+
+    .line-five svg {
+        width: 100px;
+    }
+
+    .project__image {
+        width: 100%;
+    }
+
+    .project__image img {
+        width: 100%;
+    }
+
+    .image__none {
+        height: 200px;
+    }
+}
+

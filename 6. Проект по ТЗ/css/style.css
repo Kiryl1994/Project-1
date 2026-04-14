@@ -1,0 +1,1248 @@
+:root {
+  --bg: rgb(37, 37, 45);
+  --gold: rgb(236, 198, 107);
+  --text: rgb(255, 255, 255);
+  --gray: #bdbdbd;
+  --museo: Museosanscyrl, sans-serif;
+  --museo300: MuseoSansCyrl300, sans-serif;
+  --museo500: MuseoSansCyrl500, sans-serif;
+  --museobold: MuseoSansCyrlBold, sans-serif;
+  --neumann: Neumann, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: Museosanscyrl;
+  src: url("../fonts/Museosanscyrl.otf");
+}
+
+@font-face {
+  font-family: MuseoSansCyrlBold300;
+  src: url("../fonts/MuseoSansCyrlBold300.ttf");
+}
+
+@font-face {
+  font-family: MuseoSansCyrlBold500;
+  src: url("../fonts/MuseoSansCyrlBold500.ttf");
+}
+
+@font-face {
+  font-family: MuseoSansCyrlBold;
+  src: url("../fonts/MuseoSansCyrlBold.ttf");
+}
+
+@font-face {
+  font-family: Neumann;
+  src: url("../fonts/Neumann.otf");
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main {
+  background-image: url(../images/background.png);
+}
+
+.burger {
+  width: 35px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.burger span {
+  height: 3px;
+  width: 100%;
+  background: white;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.logo {
+  margin-left: 130px;
+}
+
+.header__inner {
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 18px;
+  font-family: var(--museo300);
+  color: var(--text);
+  position: relative;
+  left: 365px;
+}
+
+.nav a:hover {
+  color: var(--gold);
+}
+
+.social {
+  padding-top: 70px;
+}
+
+.social img:hover {
+  transform: scale(1.2);
+  opacity: 0.9;
+}
+
+.left {
+  padding-left: 30px;
+}
+
+#burger{
+  width: 40px;
+  height: 28px;
+}
+
+.menu__main {
+  font-size: 40px;
+  font-family: var(--neumann);
+  color: var(--text);
+  position: relative;
+  left: 365px;
+}
+
+#menu{
+  position: fixed;
+  top: 0;
+  left: -1000px;
+  width: 612px;
+  height: 100vh;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: 0.4s;
+  z-index: 1000;
+  padding-top: 25px;
+}
+
+
+#menu.open {
+  left: 0px;
+}
+
+#menu a {
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.menu__header {
+  display: flex;
+}
+
+.menu__close {
+  position: relative;
+  left: 365px;
+  font-size: 40px;
+  cursor: pointer;
+  color: white;
+}
+
+.phone {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 18px;
+  font-family: var(--museobold);
+}
+
+.order__input {
+  display: flex;
+}
+
+.order__input svg {
+  margin-right: 8px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+.order__input a {
+  font-size: 16px;
+  font-family: var(--museobold);
+  color: var(--gold);
+  text-decoration: none;
+  padding-top: 2px;
+}
+
+.order__input a:hover {
+  border-bottom: 1px solid var(--gold);
+}
+
+.social img {
+  width: 30px;
+  height: 30px;
+}
+
+
+
+.scroll {
+  display: block;
+  position: absolute;
+  top: 520px;
+}
+
+.scroll a {
+  text-decoration: none;
+}
+
+.scroll__image img {
+  position: absolute;
+  top: 130px;
+  left: 8px;
+  cursor: pointer;
+}
+
+.scroll__text {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: rgb(186, 186, 186);
+  writing-mode: sideways-lr;
+  cursor: pointer;
+}
+
+.main__info {
+  padding-top: 162px;
+  padding-bottom: 220px;
+}
+
+.main__text {
+  text-align: center;
+  justify-self: center;
+}
+
+h2 {
+  font-family: var(--neumann);
+  color: var(--gold);
+  font-size: 40px;
+}
+
+.main__text h1 {
+  font-family: var(--neumann);
+  color: var(--gold);
+  font-size: 50px;
+  text-align: center;
+  max-width: 555px;
+}
+
+.main__text p {
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: var(--text);
+  padding-top: 25px;
+  padding-bottom: 40px;
+}
+
+.button {
+  background-image: -moz-linear-gradient( 0deg, rgb(252,195,114) 0%, rgb(240,219,188) 100%);
+  background-image: -webkit-linear-gradient( 0deg, rgb(252,195,114) 0%, rgb(240,219,188) 100%);
+  background-image: -ms-linear-gradient( 0deg, rgb(252,195,114) 0%, rgb(240,219,188) 100%);
+  width: 300px;
+  height: 60px;
+  text-decoration: none;
+  border-radius: 45px;
+  border: 1px solid rgb(252,195,114);
+  color: var(--bg);
+  cursor: pointer;
+}
+
+.button-main {
+  font-size: 18px;
+  font-family: var(--museobold);
+}
+
+.icon {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.icon img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon img:hover {
+  transform: scale(1.2);
+  opacity: 0.9;
+}
+
+
+
+
+
+.project {
+  margin: 0 auto;
+}
+
+.project h2 {
+  text-align: center;
+  padding-top: 102px;
+  padding-bottom: 70px;
+  font-size: 40px;
+}
+
+.project__description {
+  display: flex;
+  justify-content: space-between;
+  gap: 116px;
+}
+
+.image-gap {
+  display: flex;
+  justify-content: space-between;
+}
+
+.image-gap img {
+  max-width: 100%;
+}
+
+.project__information h3 {
+  font-size: 30px;
+  font-family: var(--museo500);
+  color: var(--text);
+}
+
+.project__information p {
+  font-size: 18px;
+  font-family: var(--museo300);
+  color: var(--text);
+  padding-top: 40px;
+  width: 455px;
+}
+
+.ellipse {
+  display: flex;
+  justify-content: space-between;
+}
+
+.information__ellipse {
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid var(--gold);
+  width: 108px;
+  height: 108px;
+  display: flex;
+  text-align: center;
+  transition: .5s;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.project__information span {
+  font-size: 20px;
+  font-family: var(--museo500);
+  color: var(--gold);
+  display: block;
+  margin: auto;
+  transition: .5s;
+}
+
+.information__ellipse:hover {
+  background-color: var(--gold);
+}
+
+.project__information span:hover {
+  color: var(--bg);
+}
+
+.ellipse-one {
+  margin-left: 70px;
+}
+
+.button-project {
+  width: 365px;
+  height: 60px;
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: rgb(37, 37, 45);
+}
+
+.button__second {
+  border-color: var(--text);
+  border-style: solid;
+  background: transparent;
+  width: 363px;
+  height: 58px;
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: var(--text);
+  margin-top: 20px;
+}
+
+.description-one {
+  padding-top: 113px;
+}
+
+.description-none {
+  display: none;
+  padding-top: 113px;
+}
+
+.description-none.active {
+  display: flex;
+}
+
+.other__text img {
+  transition: transform 0.3s;
+}
+
+.other.active img {
+  transform: rotate(180deg);
+}
+
+.image__none {
+  width: 588px;
+  height: 370px;
+}
+
+.other {
+  display: flex;
+  justify-content: center;
+  padding-top: 63px;
+}
+
+.other__text {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: rgb(137, 137, 138);
+  cursor: pointer;
+}
+
+
+
+
+
+.technology {
+padding: 120px 0;
+}
+
+.technology h2 {
+  text-align: center;
+}
+
+.technology__content {
+  display: grid;
+  position: relative;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-top: 83px;
+}
+
+.technology__item {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+.tech-item h3 {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+}
+
+.tech-item p {
+  font-size: 16px;
+  font-family: var(--museo);
+  color: var(--text);
+  width: 265px;
+}
+
+.tech-item__line {
+  position: absolute;
+}
+
+.line-one {
+  top: 165px;
+  left: 220px;
+  z-index: 100;
+}
+
+.line-two {
+  top: 430px;
+  left: 270px;
+  z-index: 100;
+}
+
+.line-three {
+  top: 566px;
+  right: 585px;
+  z-index: 100;
+}
+
+.line-four {
+  top: 215px;
+  right: 330px;
+  z-index: 100;
+}
+
+.line-five {
+  top: 325px;
+  right: 330px;
+  z-index: 100;
+}
+
+.item-two {
+  justify-self: end;
+}
+
+.item-three {
+  justify-self: end;
+}
+
+.item-four {
+  justify-self: center;
+  align-self: center;
+}
+
+
+
+
+
+.house h2 {
+  text-align: center;
+}
+
+.new__home {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-top: 70px;
+  gap: 100px 0px;
+  padding-bottom: 70px;
+}
+
+.new__step {
+  display: grid;
+  grid-template-columns: 0.1fr 2fr;
+}
+
+.home__number {
+  font-size: 70px;
+  font-family: var(--neumann);
+  color: rgb(57, 57, 67);
+  line-height: 0.857;
+}
+
+.home__title {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  align-self: end;
+}
+
+.home__image {
+  position: relative;
+  top: -10px;
+  left: 11px;
+}
+
+.home__text {
+  font-size: 18px;
+  font-family: var(--museo);
+  color: var(--text);
+  line-height: 1.278;
+}
+
+.text-one {
+  width: 220px;
+}
+
+.text-two {
+  width: 200px;
+}
+
+.bid {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  line-height: 1.278;
+}
+
+.phone-two {
+  font-size: 18px;
+  font-family: var(--museo);
+  color: var(--text);
+  line-height: 1.278;
+  text-decoration: none;
+}
+
+
+
+.achievements h2 {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.products-slider {
+  width: 100%;
+  padding-top: 80px;
+}
+
+.slider {
+  height: 500px;
+}
+
+.slider__image {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.slider img {
+  width: 60%;
+  align-self: center;
+}
+
+.slider__text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 720px;
+  justify-self: center;
+  background-color: rgb(49, 49, 57);
+}
+
+.line {
+  background-color: var(--text);
+  width: 1px;
+  height: 45px;
+  z-index: 209;
+  position: absolute;
+  left: 600px;
+  bottom: 35px;
+}
+
+.slider__text-main {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  position: relative;
+  left: 60px;
+}
+
+.slider__text-dimensions span {
+  font-size: 16px;
+  left: 50px;
+}
+
+.slider__text-dimensions {
+  font-size: 16px;
+  font-family: var(--museo500);
+  color: var(--text);
+  position: relative;
+  left: 50px;
+}
+
+.slider__text-address {
+  font-size: 16px;
+  font-family: var(--museo500);
+  color: var(--text);
+  position: relative;
+  left: 60px;
+}
+
+.slider__text-square span {
+  font-size: 16px;
+  left: 50px;
+}
+
+.slider__text-square {
+  font-size: 16px;
+  font-family: var(--museo500);
+  color: var(--text);
+  position: relative;
+  left: 50px;
+}
+
+.img-one {
+  height: 415px;
+}
+
+
+.swiper-button-next {
+  color: var(--gold);
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid var(--gold);
+  width: 48px;
+  height: 48px;
+}
+
+:root {
+  --swiper-navigation-size: 16px;
+}
+
+.swiper-button-prev {
+  color: var(--gold);
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid var(--gold);
+  width: 48px;
+  height: 48px;
+}
+
+.swiper-pagination-bullet {
+  background-color: var(--gold);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.guarantee {
+  display: flex;
+  justify-content: center;
+}
+
+.guarantee h2 {
+  text-align: center;
+  padding-top: 120px;
+}
+
+.guarantee__main {
+  display: flex;
+  padding-top: 70px;
+}
+
+.guarantee__term {
+  display: flex;
+  background-color: rgb(57, 57, 67);
+  width: 588px;
+  height: 140px;
+  justify-content: space-evenly;
+  
+}
+
+.term-one {
+  margin-left: 24px;
+}
+
+.guarantee__text h3 {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  padding-top: 30px;
+}
+
+.guarantee__text p {
+  font-size: 18px;
+  font-family: var(--museo);
+  color: var(--text);
+  line-height: 1.278;
+  width: 377px;
+  padding-top: 5px;
+}
+
+.guarantee__image {
+  padding-top: 44px;
+}
+
+.guarantee__estimate {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.guarantee__payment {
+  padding-top: 60px;
+  justify-items: center;
+}
+
+.guarantee__payment h3 {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  text-align: center;
+  width: 295px;
+  height: 45px;
+  padding-top: 30px;
+}
+
+.guarantee__payment p {
+  font-size: 18px;
+  font-family: var(--museo);
+  color: var(--text);
+  line-height: 1.278;
+  width: 270px;
+  height: 40px;
+  padding-top: 15px;
+}
+
+.oval {
+  border-width: 1px;
+  border-color: var(--gold);
+  border-style: solid;
+  border-radius: 50%;
+  width: 138px;
+  height: 138px;
+  justify-self: center;
+}
+
+.guarantee__payment img {
+  padding-top: 30px;
+}
+
+.button-second {
+  display: block;
+  border-color: var(--text);
+  border-style: solid;
+  background: transparent;
+  width: 363px;
+  height: 58px;
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: var(--text);
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+
+
+
+
+.main__form {
+  display: flex;
+  padding-top: 121px;
+  padding-bottom: 70px;
+}
+
+.order__form {
+  padding-left: 78px;
+}
+
+.order__form h2 {
+  text-align: center;
+}
+
+.order-form {
+  padding-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.main__input {
+  padding-top: 20px;
+  justify-self: center;
+}
+
+.main__input input {
+  background: var(--bg);
+}
+
+.input-one input{
+  font-size: 18px;
+  font-family: var(--museo300);
+  color: var(--text);
+  background-color: var(--bg);
+  border-width: 1px;
+  border-color: var(--text);
+  border-style: solid;
+  border-radius: 45px;
+  width: 407px;
+  height: 56px;
+  padding-left: 26px;
+}
+
+.input-one:focus {
+  background: var(--bg);
+}
+
+.btn__two {
+  width: 409px;
+  height: 60px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: rgb(37, 37, 45);
+}
+
+.input__text {
+  display: flex;
+  width: 350px;
+  padding-top: 30px;
+}
+
+.input__click {
+  border-width: 1px;
+  border-color: var(--text);
+  border-style: solid;
+  width: 18px;
+  height: 18px;
+}
+
+.text-input {
+  font-size: 14px;
+  font-family: var(--museo500);
+  color: var(--text);
+  line-height: 1.286;
+  padding-left: 20px;
+}
+
+.input__text a {
+  font-size: 14px;
+  font-family: var(--museo500);
+  color: var(--text);
+}
+
+
+
+.main__map {
+  display: flex;
+  justify-content: space-between;
+  background-image: url(../images/maps.png);
+}
+
+.map__image {
+  padding-top: 260px;
+  padding-bottom: 100px;
+}
+
+.map__text {
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  flex-wrap: wrap;
+  text-align: center;
+  max-width: 440px;
+}
+
+.map__text h2 {
+  font-size: 60px;
+  line-height: 1.167;
+  font-weight: 100;
+  padding-bottom: 30px;
+}
+
+.map__text p {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  line-height: 1.278;
+  padding-bottom: 40px;
+}
+
+.btn-second {
+  font-size: 18px;
+  font-family: var(--museobold);
+  color: rgb(37, 37, 45);
+}
+
+.location-one {
+  position: relative;
+  left: 145px;
+  top: 195px;
+}
+
+.location-two {
+  position: relative;
+  left: 105px;
+  top: 340px;
+}
+
+.location-three {
+  position: relative;
+  left: 190px;
+  top: 240px;
+}
+
+.location-four {
+  position: relative;
+  left: 190px;
+  top: 320px;
+}
+
+.location-five {
+  position: relative;
+  left: 205px;
+  top: 300px;
+}
+
+.location-six {
+  position: relative;
+  left: 190px;
+  top: 400px;
+}
+
+.location-seven {
+  position: relative;
+  top: 170px;
+  right: 100px;
+}
+
+.location-eight {
+  position: relative;
+  top: 290px;
+  right: 220px;
+}
+
+.location-nine {
+  position: relative;
+  top: 345px;
+  right: 155px;
+}
+
+.location-ten {
+  position: relative;
+  top: 420px;
+  right: 220px;
+}
+
+.location-eleven {
+  position: relative;
+  top: 450px;
+  right: 210px;
+}
+
+.main__footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-top: 50px;
+  padding-bottom: 115px;
+}
+
+.address {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  line-height: 1.278;
+  align-self: end;
+  font-style: normal;
+}
+
+.phone-two {
+  align-self: end;
+  justify-self: end;
+}
+
+.time {
+  font-size: 18px;
+  font-family: var(--museo500);
+  color: var(--text);
+  line-height: 1.278;
+  padding-top: 30px;
+}
+
+.logo-two {
+  justify-self: center;
+}
+
+.social-two {
+  justify-self: center;
+  padding-top: 54px;
+}
+
+.input-click {
+  display: flex;
+  justify-self: end;
+  padding-top: 12px;
+}
+
+.input-click svg {
+  margin-right: 8px;
+}
+
+.input-click a {
+  text-decoration: none;
+  font-size: 16px;
+  font-family: var(--museobold);
+  color: var(--gold);
+  text-decoration: none;
+  padding-top: 2px;
+}
+
+.input-click span:hover {
+  border-bottom: 1px solid var(--gold);
+}
+
+.input-click svg {
+  margin-right: 8px;
+  animation: pulse-2 1s infinite;
+}
+
+@keyframes pulse-2 {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+.error {
+  border: 1px solid red;
+}
+
+.error-message {
+  color: red;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+
+#order-form p {
+  font-size: 20px;
+}
+
+.popup-overlay {
+  display: none; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); 
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s;
+}
+.popup-close:hover {
+  color: #000;
+}
+
+.popup h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+.popup form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.popup input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.popup input.error {
+  border-color: red;
+}
+
+.popup small.error-message {
+  color: red;
+  font-size: 12px;
+  text-align: left;
+  display: block;
+}
+
+.button.btn-submit {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+  margin: auto;
+}
+
+.button.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.success-message {
+  font-size: 16px;
+  color: #28a745;
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .popup {
+    padding: 20px 15px;
+  }
+  .popup h2 {
+    font-size: 20px;
+  }
+  .button.btn-submit {
+    font-size: 14px;
+  }
+}
+
+.guarantee a {
+  text-decoration: none;
+}
